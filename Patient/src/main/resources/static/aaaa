@@ -1,0 +1,21 @@
+create doctor: /admin/doctor/3
+  {
+        "phone": "+0987654321",
+        "lastName": "Иванов",
+        "firstName": "Иван"
+}
+
+
+
+create appointment: http://localhost:8080/admin/appointment
+  {
+ "patientId": "752",
+    "doctorId": "152",
+    "reason": "чтото нето",
+    "date": "2025-02-13 16:00:00"
+
+}
+
+set status: http://localhost:8080/admin/appointment/502?status=CONFIRMED
+
+
